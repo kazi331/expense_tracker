@@ -1,6 +1,9 @@
+import Stats from "@/components/pages/invoice/Stats";
 
 export default function Invoice() {
     return (
-        <div>Invoice</div>
+        <div className="py-4">
+            <Stats />
+        </div>
     )
 }
