@@ -2,7 +2,7 @@ import { Bell, Search } from "lucide-react";
 
 export default function DashboardHeader() {
     return (
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between mb-6">
             <h2 className="text-primary text-3xl font-bold">Hello, James</h2>
             <div className="flex gap-x-2">
                 <div className="relative">
