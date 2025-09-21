@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function Transactions() {
     return (
-        <div className="mt-4">
+        <div className="mt-4 mb-2">
             <div className="flex items-center justify-between">
                 <p className="text-lg font-semibold">Create invoice</p>
                 <button className="bg-gray-100 rounded-lg p-3 cursor-pointer">
