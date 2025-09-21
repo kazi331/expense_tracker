@@ -32,7 +32,7 @@ export default function Sidebar() {
             </Link>
 
             {/* user profile section */}
-            <div className="my-4 flex items-center justify-start gap-x-2 p-2 rounded-lg bg-gray-100">
+            <div className="my-4 flex items-center justify-start gap-x-3 p-2 rounded-lg bg-gray-100">
                 <div className="size-10 border border-gray-300 rounded-full bg-gray-300">
                     <Image src="/images/avatar.png" alt="avatar" width={48} height={48} className="rounded-full" />
                 </div>

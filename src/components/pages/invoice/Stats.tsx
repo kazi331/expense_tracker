@@ -1,19 +1,7 @@
+import { invoiceStats } from "@/_data";
+import { State } from "@/lib/types";
 import { currency } from "@/lib/utils";
 import { Banknote } from "lucide-react";
-
-interface State {
-    title: string;
-    date: string;
-    balance: number;
-    bg: string;
-    parcentage: number
-}
-
-const invoiceStats: State[] = [
-    { title: "Balance", date: 'November 2022', balance: 18345, bg: '#C5CBFF', parcentage: 76 },
-    { title: "Income", date: 'December 2025', balance: 15634, bg: '#E1E7E9', parcentage: 56 },
-    { title: "Expenses", date: 'August 2023', balance: 12654, bg: '#F4D1DD', parcentage: 86 },
-]
 
 export default function Stats() {
     return (
